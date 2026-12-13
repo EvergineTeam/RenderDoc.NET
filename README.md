@@ -1,5 +1,5 @@
 # RenderDoc.NET
-This repository contains low-level bindings for RenderDoc used in Evergine for .NET 10.0.
+This repository contains low-level bindings for RenderDoc used in Evergine for .NET 11.
 This binding is auto-generated from renderdoc api header: https://github.com/baldurk/renderdoc/blob/v1.x/renderdoc/api/app/renderdoc_app.h
 
 Official documentation: https://renderdoc.org/docs/in_application_api.html
@@ -7,6 +7,8 @@ Official documentation: https://renderdoc.org/docs/in_application_api.html
 [![CI](https://github.com/EvergineTeam/RenderDoc.NET/actions/workflows/CI.yml/badge.svg)](https://github.com/EvergineTeam/RenderDoc.NET/actions/workflows/CI.yml)
 [![CD](https://github.com/EvergineTeam/RenderDoc.NET/actions/workflows/CD.yml/badge.svg)](https://github.com/EvergineTeam/RenderDoc.NET/actions/workflows/CD.yml)
 [![Nuget](https://img.shields.io/nuget/v/Evergine.Bindings.RenderDoc?logo=nuget)](https://www.nuget.org/packages/Evergine.Bindings.RenderDoc)
+
+> Targets .NET 11 (`net11.0`). On .NET 10, stay on `Evergine.Bindings.RenderDoc` 2026.4.1.21, the last version built for it.
 
 ## Features
 
